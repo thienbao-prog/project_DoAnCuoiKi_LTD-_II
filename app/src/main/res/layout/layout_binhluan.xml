@@ -1,0 +1,68 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp">
+
+    <!-- Avatar -->
+    <ImageView
+        android:id="@+id/imgAvatar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="10dp"
+        android:src="@drawable/truyen"
+        android:scaleType="centerCrop"
+        android:background="@drawable/bg_avatar_circle"/>
+
+    <!-- Khung nội dung -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:layout_marginStart="8dp"
+        android:orientation="vertical"
+        android:background="@drawable/bg_comment"
+        android:padding="8dp">
+
+        <!-- Tên -->
+        <TextView
+            android:id="@+id/tvTenNguoiDung"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Me may beo"
+            android:textStyle="bold"
+            android:textColor="#000"
+            android:textSize="14sp"/>
+
+        <!-- Nội dung comment -->
+        <TextView
+            android:id="@+id/tvNoiDungCmt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tao la cha chung may"
+            android:textColor="#333"
+            android:textSize="14sp"
+            android:layout_marginTop="2dp"/>
+
+        <ImageView
+            android:id="@+id/imgXoa"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_delete"
+            android:visibility="gone"
+            android:layout_gravity="end"/>
+
+        <!-- Thời gian -->
+        <TextView
+            android:id="@+id/tvThoiGian"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="100 nam truoc"
+            android:textSize="12sp"
+            android:textColor="#888"
+            android:layout_marginTop="4dp"/>
+
+    </LinearLayout>
+
+
+</LinearLayout>

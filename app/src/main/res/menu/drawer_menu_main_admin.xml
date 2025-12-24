@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_main_admin_ToUser"
+        android:icon="@drawable/manager"
+        android:title="Chuyển Sang Trang User" />
+    <item
+        android:id="@+id/nav_main_admin_QLTaiKhoan"
+        android:icon="@drawable/history"
+        android:title="Quản Lí Tài Khoản" />
+    <item
+        android:id="@+id/nav_main_admin_QLSach"
+        android:icon="@drawable/seard_1"
+        android:title="Quản Lí Toàn Bộ Sách" />
+    <item
+        android:id="@+id/nav_main_admin_QLPhanLoaiSach"
+        android:icon="@drawable/phanloai"
+        android:title="Quản Lí Phân Loại Sách" />
+    <item
+        android:id="@+id/nav_main_admin_ThongKe"
+        android:icon="@drawable/thongke"
+        android:title="Thống Kê" />
+    <item
+        android:id="@+id/nav_main_admin_TTUser"
+        android:icon="@drawable/person"
+        android:title="Thông Tin Người Dùng" />
+    <item
+        android:id="@+id/nav_main_admin_LogOut"
+        android:title="Đăng xuất"
+        android:icon="@drawable/logout"
+        />
+</menu>

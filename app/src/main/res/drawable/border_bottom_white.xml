@@ -1,0 +1,17 @@
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Border dưới -->
+    <item
+        android:left="10dp"
+        android:right="10dp"
+        android:top="26dp"
+        android:bottom="0dp">
+
+        <shape>
+            <size android:height="1dp"/>
+            <solid android:color="#FFFFFF"/>
+        </shape>
+
+    </item>
+
+</layer-list>

@@ -1,0 +1,260 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F615A"
+    android:orientation="vertical"
+    tools:context=".MainQuanLi_Sach">
+    <!--Header-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="10dp"
+        android:background="#0F615A"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/tvBack_QuanLi_Sach"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:layout_gravity="center"
+            android:layout_weight="0"
+            android:background="@drawable/back" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="QUẢN LÝ SÁCH"
+            android:textColor="#4CAF50"
+            android:textSize="30sp"
+            android:maxLines="1"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="6dp"
+            app:autoSizeMaxTextSize="30dp"
+            app:autoSizeStepGranularity="1sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+    <!--Main Chính-->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#F6F4F4" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/edtIdSach"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@android:drawable/edit_text"
+            android:hint="Nhập ID sách"
+            android:layout_margin="6dp"
+            android:layout_marginTop="12dp"
+            android:layout_weight="2"
+            android:maxLines="1"
+            android:layout_marginStart="6dp"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="18sp" />
+
+        <EditText
+            android:id="@+id/edtTheLoai"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_margin="6dp"
+            android:background="@android:drawable/edit_text"
+            android:textColor="@color/black"
+            android:hint="Thể Loại"
+            android:maxLines="1"
+            android:textSize="18sp"
+            android:textColorHint="@color/black"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <EditText
+            android:id="@+id/edtTenSach"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="6dp"
+            android:layout_weight="2"
+            android:maxLines="1"
+            android:background="@android:drawable/edit_text"
+            android:hint="Nhập tên sách"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="18dp" />
+
+        <EditText
+            android:id="@+id/edtSoTrang"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:background="@android:drawable/edit_text"
+            android:hint="Số trang"
+            android:maxLines="1"
+            android:inputType="number"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="18dp" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/edtTenTacGia"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="6dp"
+            android:layout_weight="2"
+            android:background="@android:drawable/edit_text"
+            android:hint="Nhập tên tác giả"
+            android:maxLines="1"
+            android:textColor="@color/black"
+            android:textColorHint="@color/black"
+            android:textSize="18dp" />
+
+        <Spinner
+            android:id="@+id/spTinhTrang"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_margin="6dp"
+            android:layout_weight="1"
+            android:background="#FFFFFF" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+        <Spinner
+            android:id="@+id/spHinhAnh"
+            android:layout_width="0dp"
+            android:layout_height="40dp"
+            android:layout_weight="2"
+            android:layout_margin="7dp"
+            android:background="#FFFFFF" />
+
+        <ImageView
+            android:id="@+id/ivHinhAnh"
+            android:layout_width="130dp"
+            android:layout_height="60dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginEnd="6dp"
+            android:layout_marginBottom="6dp"
+            android:scaleType="fitXY"
+            android:src="@drawable/dau_pha_thuong_khung" />
+    </LinearLayout>
+    <EditText
+        android:id="@+id/edtNoiDung"
+        android:layout_width="match_parent"
+        android:layout_height="92dp"
+        android:layout_margin="6dp"
+        android:background="@android:drawable/edit_text"
+        android:hint="Nhập nội dung"
+        android:textColor="@color/black"
+        android:maxLines="1"
+        android:textColorHint="@color/black"
+        android:textSize="18dp" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#F8F6F6"
+        android:layout_marginBottom="3dp"/>
+    <!--Danh sách button-->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="5dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btnThem"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginEnd="5dp"
+            android:background="#A2C875"
+            android:maxLines="1"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="6dp"
+            app:autoSizeMaxTextSize="16dp"
+            app:autoSizeStepGranularity="1sp"
+            android:text="Thêm" />
+
+        <Button
+            android:id="@+id/btnXoa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginEnd="5dp"
+            android:background="#A2C875"
+            android:maxLines="1"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="6dp"
+            app:autoSizeMaxTextSize="16dp"
+            app:autoSizeStepGranularity="1sp"
+            android:text="Xóa" />
+
+        <Button
+            android:id="@+id/btnSua"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginEnd="5dp"
+            android:background="#A2C875"
+            android:maxLines="1"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="6dp"
+            app:autoSizeMaxTextSize="16dp"
+            app:autoSizeStepGranularity="1sp"
+            android:text="Sửa" />
+
+        <Button
+            android:id="@+id/btnLamMoi"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:layout_marginEnd="5dp"
+            android:background="#A2C875"
+            android:maxLines="1"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="6dp"
+            app:autoSizeMaxTextSize="16dp"
+            app:autoSizeStepGranularity="1sp"
+            android:text="Làm Mới" />
+    </LinearLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#F8F5F5"
+        android:layout_marginBottom="3dp"
+        android:layout_marginTop="3dp"/>
+    <!--LV hiện danh sách-->
+    <ListView
+        android:id="@+id/lvDS"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:divider="#F43F06"
+        android:dividerHeight="2dp"
+        android:scrollbars="vertical" />
+</LinearLayout>

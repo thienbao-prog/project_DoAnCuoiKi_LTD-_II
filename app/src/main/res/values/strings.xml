@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">DuAn_LTDD</string>
+    <string name="txt_khoang_thoi_gian">Khoảng Thời Gian: %1$s - %2$s</string>
+    <string name="txt_so_luong_them">Số Lượng Sách Đã Thêm: %1$d</string>
+    <string name="txt_so_luong_thu_vien">Số Lượng Sách Trong Thư Viện Hiện Tại: %1$d</string>
+    <string name="txt_khoang_thoi_gian_1">Khoảng Thời Gian: %1$s - %2$s</string>
+    <string name="txt_so_luong_doc">Số Lượng Sách Đã Đọc:: %1$d</string>
+    <string name="txt_so_luong_da_doc_hien_tai">Số Lượng Sách Đã Được Đọc Hiên Tại:: %1$d</string>
+    <string name="txt_hien_thi_text_anh_them">
+        %1$s\n
+        Thể Loại: %2$s\n
+        Trang: %3$s\n
+        Thời Điểm Thêm: %4$s
+    </string>
+    <string name="txt_hien_thi_text_anh_doc">
+        %1$s\n
+        Thể Loại: %2$s\n
+        Trang: %3$s\n
+        %4$s
+    </string>
+    <string-array name="kieu_phan_loai">
+        <item>Sách Đã Thêm</item>
+        <item>Sách Đã Đọc</item>
+        <item>Cả Hai Sách Đã Đọc Và Thêm</item>
+    </string-array>
+</resources>

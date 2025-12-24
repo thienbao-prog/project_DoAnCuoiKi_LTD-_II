@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_main_user_ToAdmin"
+        android:title="Chuyển Sang Trang Admin"
+        android:icon="@drawable/manager"
+        android:visible="true"/>
+    <item
+        android:id="@+id/nav_main_user_TimKiem"
+        android:title="Tìm Kiếm"
+        android:icon="@drawable/seard_1"/>
+    <item
+        android:id="@+id/nav_main_user_PhanLoai"
+        android:title="Phân Loại"
+        android:icon="@drawable/phanloai"/>
+    <item
+        android:id="@+id/nav_main_user_LichSuDoc"
+        android:title="Đánh Giá"
+        android:icon="@drawable/date"/>
+    <item
+        android:id="@+id/nav_main_user_DanhGia"
+        android:title="Lịch Sử Đọc"
+        android:icon="@drawable/history"/>
+    <item
+        android:id="@+id/nav_main_user_TTUser"
+        android:title="Thông Tin Người Dùng"
+        android:icon="@drawable/person"
+        />
+    <item
+        android:id="@+id/nav_main_user_LogOut"
+        android:title="Đăng xuất"
+        android:icon="@drawable/logout"
+        />
+
+</menu>

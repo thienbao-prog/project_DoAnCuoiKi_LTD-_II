@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0F615A"
+    tools:context=".MainThongKe">
+    <!--Header-->
+    <LinearLayout
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity=""
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+        <TextView
+            android:id="@+id/tvBack_TK_Admin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawableTop="@drawable/back"
+            android:layout_marginTop="20dp"
+            android:layout_marginStart="10dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Thống Kê Số Lượng"
+            android:textColor="#4CAF50"
+            android:textSize="30sp"
+            android:gravity="center"
+            app:autoSizeTextType="uniform"
+            app:autoSizeMinTextSize="6dp"
+            app:autoSizeMaxTextSize="30dp"
+            app:autoSizeStepGranularity="1sp"
+            android:textStyle="bold"
+            android:layout_marginStart="30dp"/>
+    </LinearLayout>
+    <View
+        android:id="@+id/line1"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDD4D4"
+        app:layout_constraintTop_toBottomOf="@id/toolbar" />
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="5dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintVertical_bias="0.75">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <!--Thống kê sách đọc-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/bg_item_thongke">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFFFFF"
+                        android:text="Thống Kê Số Lượng Sách"
+                        android:textSize="20sp"
+                        android:layout_marginBottom="7dp"
+                        android:layout_marginTop="3dp"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center">
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="Tổng sách"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="6dp"
+                            app:autoSizeMaxTextSize="16dp"
+                            app:autoSizeStepGranularity="1sp"
+                            android:textColor="@color/white"
+                            android:layout_weight="1"
+                            android:textSize="15sp"
+                            android:background="@drawable/bg_table_item_quanli" />
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="Sách Đã Đọc"
+                            android:layout_weight="1"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="6dp"
+                            app:autoSizeMaxTextSize="16dp"
+                            app:autoSizeStepGranularity="1sp"
+                            android:textColor="@color/white"
+                            android:textSize="15sp"
+                            android:background="@drawable/bg_table_item_quanli" />
+
+                        <TextView
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_table_item_quanli"
+                            android:gravity="center"
+                            app:autoSizeTextType="uniform"
+                            app:autoSizeMinTextSize="6dp"
+                            app:autoSizeMaxTextSize="16dp"
+                            app:autoSizeStepGranularity="1sp"
+                            android:text="Sách Chưa Đọc"
+                            android:textColor="@color/white"
+                            android:textSize="15sp" />
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center">
+                        <TextView
+                            android:id="@+id/tvTongSLSach"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="0"
+                            android:textColor="@color/white"
+                            android:layout_weight="1"
+                            android:textSize="15sp"
+                            android:background="@drawable/bg_table_item_quanli" />
+                        <TextView
+                            android:id="@+id/tvSLSachDaDoc"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="0"
+                            android:layout_weight="1"
+                            android:textColor="@color/white"
+                            android:textSize="15sp"
+                            android:background="@drawable/bg_table_item_quanli" />
+                        <TextView
+                            android:id="@+id/tvSLSachChuaDoc"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:gravity="center"
+                            android:text="0"
+                            android:layout_weight="1"
+                            android:textColor="@color/white"
+                            android:textSize="15sp"
+                            android:background="@drawable/bg_table_item_quanli" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <!--Thống kê tiến độ-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:layout_marginStart="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="5dp"
+                android:background="@drawable/bg_item_thongke">
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="#FFFFFF"
+                        android:text="Tiến Độ Đọc Sách"
+                        android:textSize="20sp" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="#FFFFFF"
+                        android:layout_marginBottom="7dp"
+                        android:layout_marginTop="6dp"/>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Tiến Độ Đọc:"
+                            android:textColor="#FFFFFF"
+                            android:textSize="15sp"/>
+                        <TextView
+                            android:id="@+id/SLTienDo"
+                            android:layout_width="60sp"
+                            android:layout_height="wrap_content"
+                            android:text="43/50"
+                            android:textColor="#FFFFFF"
+                            android:textSize="15sp"
+                            android:layout_marginStart="5dp"/>
+                        <ProgressBar
+                            android:id="@+id/pbTienDo"
+                            android:layout_width="match_parent"
+                            android:layout_height="20dp"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:progress="43"
+                            android:progressTint="#4CAF50"
+                            android:progressBackgroundTint="#000000"/>
+                    </LinearLayout>
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Thời gian đã đọc:"
+                            android:textSize="15sp"
+                            android:textColor="#FFFFFF"/>
+                        <TextView
+                            android:id="@+id/tvThoiGianDoc"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="24 ngày"
+                            android:textSize="15sp"
+                            android:textColor="#FFFFFF"
+                            android:layout_marginStart="5dp"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <!--Biểu đồ tròn sách đọc-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_item_thongke"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="5dp"
+                android:gravity="center"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Biểu Đồ Số Lượng Sách Đã Đọc"
+                    android:textColor="#FFFFFF"
+                    app:autoSizeTextType="uniform"
+                    app:autoSizeMinTextSize="6dp"
+                    app:autoSizeMaxTextSize="20dp"
+                    app:autoSizeStepGranularity="1sp"
+                    android:textSize="20sp"/>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="#DDD4D4" />
+                <com.github.mikephil.charting.charts.PieChart
+                    android:id="@+id/pieChartSLSach"
+                    android:layout_width="match_parent"
+                    android:layout_height="220dp"/>
+            </LinearLayout>
+            <!--Biểu đồ cột thể loại-->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_item_thongke"
+                android:layout_marginStart="5dp"
+                android:layout_marginTop="5dp"
+                android:layout_marginEnd="5dp"
+                android:layout_marginBottom="5dp"
+                android:gravity="center"
+                android:orientation="vertical">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Biểu Đồ Thể Loại Sách"
+                    android:textColor="#FFFFFF"
+                    app:autoSizeTextType="uniform"
+                    app:autoSizeMinTextSize="6dp"
+                    app:autoSizeMaxTextSize="20dp"
+                    app:autoSizeStepGranularity="1sp"
+                    android:textSize="20sp"/>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="5dp"
+                    android:background="#DDD4D4" />
+                <com.github.mikephil.charting.charts.BarChart
+                    android:id="@+id/barChartTheLoaiSach"
+                    android:layout_width="match_parent"
+                    android:layout_height="220dp"/>
+            </LinearLayout>
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

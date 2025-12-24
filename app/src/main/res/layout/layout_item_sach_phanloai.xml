@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal">
+
+    <ImageView
+        android:id="@+id/ivHinh_item_PL"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/kh1" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="140dp"
+        android:orientation="vertical"
+        android:paddingLeft="5dp"
+        android:paddingRight="5dp">
+
+        <TextView
+            android:id="@+id/tvTieuDe_item_PL"
+            android:layout_width="match_parent"
+            android:layout_height="30dp"
+            android:textColor="#F19E23"
+            android:text="Physics for Cats"
+            android:textSize="20dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvNoiDung_item_PL"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:textColor="@color/white"
+            android:text="Tom Gauld returns with Physics for Cats, his second collection of science-based cartoons"
+            android:textSize="18dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="20dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvThoiGianDoc_item_PL"
+                android:layout_width="0dp"
+                android:layout_height="20dp"
+                android:layout_weight="1"
+                android:textColor="@color/white"
+                android:text="Vừa cập nhật được 2 phút..."
+                android:textSize="14dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="20dp"
+                android:text="|"
+                android:textSize="14dp" />
+
+            <TextView
+                android:id="@+id/tvLoai_item_PL"
+                android:layout_width="75dp"
+                android:layout_height="20dp"
+                android:paddingStart="5dp"
+                android:textColor="@color/white"
+                android:text="Viễn tưởng"/>
+        </LinearLayout>
+
+    </LinearLayout>
+
+</LinearLayout>
